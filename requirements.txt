@@ -1,0 +1,10 @@
+pdfplumber
+requests
+beautifulsoup4
+numpy
+sentence-transformers
+faiss-cpu
+groq
+python-dotenv
+streamlit
+pytest
